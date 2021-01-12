@@ -6,3 +6,5 @@ Lukornia - Tinkered with command blocks, tinkered with making an iOS app, now he
 DenimRed - Almost a decade's worth of miscellaneous game dev work, Discord bot making, and a _lot_ of game modding (especially Minecraft and Skyrim). All personal projects, no real-world experience. Jack of all trades, master of _literally nothing_. Favorite game is Dark Souls. All of em.
 
 Ciaran - Fourth-year music tech student, I'm good at Max/MSP and Linux stuff and am trying to learn Forge - Braid
+
+https://github.com/EddieRingle - Android developer since 2009, professionally since 2012, with most if not all of that work done in Kotlin since 2015. Currently Senior Software Engineer @ GOAT. Additional experience with game development, iOS (eww, I know), backend systems, audio/video streaming, continuous integration, and more. My Minecraft modding-related experience is so old it's essentially irrelevant.
