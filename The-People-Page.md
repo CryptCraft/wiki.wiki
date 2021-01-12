@@ -11,3 +11,5 @@ Ciaran - Fourth-year music tech student, I'm good at Max/MSP and Linux stuff and
 https://github.com/EddieRingle - Android developer since 2009, professionally since 2012, with most if not all of that work done in Kotlin since 2015. Currently Senior Software Engineer @ GOAT. Additional experience with game development, iOS (eww, I know), backend systems, audio/video streaming, continuous integration, and more. My Minecraft modding-related experience is so old it's essentially irrelevant.
 
 Nahem (Hamish) - Hobbyist since 2013 with general experience in Java (Business Apps in Spring Framework, GameDev in LibGDX and a little bit of LWJGL) and GameDev experience primarily in the Godot Engine (C#) - Wurm Unlimited
+
+Feffer - Been working at Gearbox Software for about 3 years. I was hired as a designer but did programming for Borderlands 2 VR. I've been a mission designer since then so I'm assuming everyone here is better at programming than me. My Minecraft experience is I had to teach minecraft modding for a week at a summer camp :| Favorite game is Majora's Mask maybe?
