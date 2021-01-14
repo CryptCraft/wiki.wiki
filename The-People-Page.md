@@ -34,3 +34,7 @@
 ### Celes
 * 10 Years of development experience ranging from student to professional. Currently a software engineer by profession.  I have a degree in computer science.
 * Favorite game: Final Fantasy 6
+
+### Junky (Sammy)
+* A programmer with a concentration in Video Game Programming. Currently enrolled at Columbia College of Chicago. While I have little in terms of prior work experience, I am currently in development with another Game Designer to develop an IOS/Andriod App called Unforged.
+* My Favorite Game is Celeste, and I have written papers on how brilliant the gameplay plays into the story. My goal in Game design is to develop a game as perfectly crafted as Celeste.
