@@ -1,17 +1,31 @@
-Provide your name, prior work experience (both in and out of minecraft!), and your favorite video game.
+## Provide your name, prior work experience (both in and out of minecraft!), and your favorite video game.
 
-DaveKap - A dozen years as Release Engineer and a few more years as an indie Game Developer - Blast Corps.
+### DaveKap
+* A dozen years as Release Engineer and a few more years as an indie Game Developer
+* Favorite game: Blast Corps.
 
-Lukornia - Tinkered with command blocks, tinkered with making an iOS app, now here! - Super Paper Mario
+### Lukornia
+* Tinkered with command blocks, tinkered with making an iOS app, now here! 
+* Favorite game: Super Paper Mario
 
-[DenimRed](https://github.com/DenimRed) - Almost a decade's worth of miscellaneous game dev work, Discord bot making, and a _lot_ of game modding (especially Minecraft and Skyrim). All personal projects, no real-world experience. Jack of all trades, master of _literally nothing_. Favorite game is Dark Souls. All of em.
+### [DenimRed](https://github.com/DenimRed)
+* Almost a decade's worth of miscellaneous game dev work, Discord bot making, and a _lot_ of game modding (especially Minecraft and Skyrim). All personal projects, no real-world experience. Jack of all trades, master of _literally nothing_.
+* Favorite game is Dark Souls. All of em.
 
-Ciaran - Fourth-year music tech student, I'm good at Max/MSP and Linux stuff and am trying to learn Forge - Braid
+### Ciaran
+* Fourth-year music tech student, I'm good at Max/MSP and Linux stuff and am trying to learn Forge
+* Favorite game: Braid
 
-https://github.com/EddieRingle - Android developer since 2009, professionally since 2012, with most if not all of that work done in Kotlin since 2015. Currently Senior Software Engineer @ GOAT. Additional experience with game development, iOS (eww, I know), backend systems, audio/video streaming, continuous integration, and more. My Minecraft modding-related experience is so old it's essentially irrelevant.
+### https://github.com/EddieRingle
+* Android developer since 2009, professionally since 2012, with most if not all of that work done in Kotlin since 2015. Currently Senior Software Engineer @ GOAT. Additional experience with game development, iOS (eww, I know), backend systems, audio/video streaming, continuous integration, and more. My Minecraft modding-related experience is so old it's essentially irrelevant.
 
-Nahem (Hamish) - Hobbyist since 2013 with general experience in Java (Business Apps in Spring Framework, GameDev in LibGDX and a little bit of LWJGL) and GameDev experience primarily in the Godot Engine (C#) - Wurm Unlimited
+### Nahem (Hamish)
+* Hobbyist since 2013 with general experience in Java (Business Apps in Spring Framework, GameDev in LibGDX and a little bit of LWJGL) and GameDev experience primarily in the Godot Engine (C#)
+* Favorite game: Wurm Unlimited
 
-Feffer - Been working at Gearbox Software for about 3 years. I was hired as a designer but did programming for Borderlands 2 VR. I've been a mission designer since then so I'm assuming everyone here is better at programming than me. My Minecraft experience is I had to teach minecraft modding for a week at a summer camp :| Favorite game is Majora's Mask maybe?
+### Feffer 
+* Been working at Gearbox Software for about 3 years. I was hired as a designer but did programming for Borderlands 2 VR. I've been a mission designer since then so I'm assuming everyone here is better at programming than me. My Minecraft experience is I had to teach minecraft modding for a week at a summer camp :|
+* Favorite game is Majora's Mask maybe?
 
-RyanV - Self-taught Minecraft Modding hobbyist for around 7 years. I currently also help out with coding for another Minecraft project, which is entirely server-side. I've also dabbled with making Discord bots, other game mods, and making game prototypes in Unity and Unreal. Enthusiastic about Game Design, and looking to improve and get into coding as a profession. Worked with Java, Python, C#, JS, and HTML.
+### RyanV 
+* Self-taught Minecraft Modding hobbyist for around 7 years. I currently also help out with coding for another Minecraft project, which is entirely server-side. I've also dabbled with making Discord bots, other game mods, and making game prototypes in Unity and Unreal. Enthusiastic about Game Design, and looking to improve and get into coding as a profession. Worked with Java, Python, C#, JS, and HTML.
