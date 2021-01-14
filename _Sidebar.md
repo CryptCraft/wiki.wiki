@@ -1,9 +1,9 @@
 # Getting Started
 [Development Requirements](Development-Requirements)
 
-[Forge Resources](Recommended-Forge-Resources)
-
 [GitHub Resources](GitHub-Resources)
+
+[Forge Resources](Recommended-Forge-Resources)
 
 # The Team
 [The People Page](The-People-Page)
