@@ -56,3 +56,11 @@
 * Been part of the game industry for about 3 years now, some small internships and a design position with Force Field Entertainment, a VR company base in Amsterdam developing for Oculus Quest.
 * Moved across country for **_love_** and am now exploring freelance work, started making Minecraft mods on Fiverr about a year ago. Now slowly transitioning into making Unity and Unreal tutorials for different companies.
 * Favorite game: Terraria
+
+### [Narry](https://github.com/NarryG)
+* Free time dev with a bachelors in C.S. ~8 years of experience in various languages. I like to get my hands on everything, but I mostly work in C#. Full-time work in defensive infosec.
+* Mostly develop experimental software. My main project over the past few years has been the [Real Time Corruptor](https://redscientist.com/rtc). A toolset for doing game corruptions. If you watch Vinny, this is the program he uses.  
+* I used to be super active in the Source Filmmaker community, as well as somewhat active in the Gmod & TF2 modding communities, so I know my way around gamedev, although I never actually did it in full-force until 2020.  
+* I taught myself Unity and acted as the lead technical director on [Vine Realms](https://varietyishope.itch.io/vinerealms) over the course of 4 months from March - July 2020. Vine Realms is an online multiplayer walking simulator created for the yearly [Vinesauce is Hope](https://hope.vineshroom.net/) charity event. I did everything from programming the entire game to managing the network infrastructure, and pretty much everything technical in-between. 
+* I have never modded Minecraft in my life. I'm here to act as the thorn in everyone's side as well as do infrastructure stuff. I'm very good at finding edge-cases.
+* Favorite game: Uhhhhh
