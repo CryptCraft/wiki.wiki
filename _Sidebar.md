@@ -6,6 +6,8 @@
 [Forge Resources](Recommended-Forge-Resources)
 
 # The Work
+[Basic Organization](Basic-Organization)
+
 [Kanban Board](https://github.com/orgs/CryptCraft/projects/2)
 
 [Task List](https://github.com/CryptCraft/early-prototypes/issues)
