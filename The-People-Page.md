@@ -45,3 +45,8 @@
 ### CrunchTheory
 * A programmer for the last 4 years starting in High School. Currently going through college to major in Computer Science. 
 * My Favorite Game is Legend of Zelda: Ocarina of Time
+
+### [Martmists](https://github.com/MaryWeeb)
+* A programmer with ~7-8 years of experience in various languages. Currently working, but planning to attend College (Computer Science) in year 2021-2022.
+* Mostly a server-side Fabric dev, but able to work in various fields in minecraft. New to forge.
+* Favorite game: Stellaris
