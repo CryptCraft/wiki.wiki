@@ -69,3 +69,7 @@
 * Current senior in college, getting a BA in Computer Science, I mainly have experience in Java, Python, machine learning, and Android app development.
 * I work for iDTech, a company that teaches children ages 7 to 17 how to code different things. I taught some Forge Minecraft modding here, mostly how to add new blocks, armor, and tools/weapons.
 * Favorite game: Detroit: Become Human
+
+### Layl
+* Currently a full-time Kotlin backend developer. Some previous experience in game development through contract work and a game dev education.
+* Favorite game: Minecraft, I know, boring choice
