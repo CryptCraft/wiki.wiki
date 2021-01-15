@@ -7,6 +7,10 @@
 * Style guide: [Android](https://source.android.com/setup/contribute/code-style)
 * Configuration file format: TOML
 
+## Currently used mods
+* [Simple Voice Chat](https://github.com/henkelmax/simple-voice-chat)
+* [Create](https://www.curseforge.com/minecraft/mc-mods/create)
+
 ## Code Reviews
 If you're pushing code that will touch anyone else's code or any other part of this project, get a code review. You should always try to get your code reviewed by someone who did not review your last commit.
 
