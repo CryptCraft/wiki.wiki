@@ -62,5 +62,5 @@
 * Mostly develop experimental software. My main project over the past few years has been the [Real Time Corruptor](https://redscientist.com/rtc). A toolset for doing game corruptions. If you watch Vinny, this is the program he uses.  
 * I used to be super active in the Source Filmmaker community, as well as somewhat active in the Gmod & TF2 modding communities, so I know my way around gamedev, although I never actually did it in full-force until 2020.  
 * I taught myself Unity and acted as the lead technical director on [Vine Realms](https://varietyishope.itch.io/vinerealms) over the course of 4 months from March - July 2020. Vine Realms is an online multiplayer walking simulator created for the yearly [Vinesauce is Hope](https://hope.vineshroom.net/) charity event. I did everything from programming the entire game to managing the network infrastructure, and pretty much everything technical in-between. 
-* I have never modded Minecraft in my life. I'm here to act as the thorn in everyone's side as well as do infrastructure stuff. I'm very good at finding edge-cases.
+* I have never modded Minecraft in my life. I'm here to act as the thorn in everyone's side, do infrastructure stuff if needed, and be a person to bounce things off of. I'm very good at finding edge-cases.
 * Favorite game: Uhhhhh
