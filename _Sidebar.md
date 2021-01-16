@@ -8,6 +8,8 @@
 # The Work
 [Basic Organization](Basic-Organization)
 
+[Current Design Concerns](Current Design Concerns)
+
 # Important Links
 [Kanban Board](https://github.com/orgs/CryptCraft/projects/2)
 
