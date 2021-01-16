@@ -3,3 +3,5 @@
 * Taking screenshots - [ShareX](https://getsharex.com/)
 
 * Managing code versioning - [SourceTree](https://www.sourcetreeapp.com/)
+
+* Multi-instance Minecraft launcher - [MultiMC](https://multimc.org/)
