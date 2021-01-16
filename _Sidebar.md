@@ -5,6 +5,8 @@
 
 [Forge Resources](Recommended-Forge-Resources)
 
+[Useful Tools](Useful-Tools)
+
 # The Work
 [Basic Organization](Basic-Organization)
 
