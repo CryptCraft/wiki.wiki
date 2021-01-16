@@ -1,4 +1,6 @@
 # Getting Started
+[New Member Orientation](New-Member-Orientation)
+
 [Development Requirements](Development-Requirements)
 
 [GitHub Resources](GitHub-Resources)
