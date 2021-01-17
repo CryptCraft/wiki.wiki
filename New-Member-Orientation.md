@@ -5,6 +5,7 @@
 * Enter your schedule [here](https://docs.google.com/spreadsheets/d/1gHYU3zBdOD2eqlzL9qHlPc4VW_u3Z6ITEgnfd79gmBk/edit#gid=0) so we can manage meeting times as best we can.
 
 ## Expectations
-For developers, there is a set of expectations you should keep in mind!
+For developers, there is a set of expectations you should keep in mind while working on this project!
 * DaveKap is the lead organizer of the programmers. If you have any comments/questions/concerns about the project, feel free to ping him!
 ** We also have [Mentors](Mentors) who can help you with more specific problems if it relates to their field.
+* **Always ask questions** if you are ever confused or concerned about something! Never keep a problem to yourself, that's the quickest path towards failure. "Better late than never" is also in effect, so if you discover late that you had a problem that needed voicing, voice it immediately!
