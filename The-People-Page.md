@@ -17,7 +17,7 @@
 * Favorite game: Braid
 
 ### [EddieRingle](https://github.com/EddieRingle)
-* Android developer since 2009, professionally since 2012, with most if not all of that work done in Kotlin since 2015. Currently Senior Software Engineer @ GOAT. Additional experience with game development, iOS (eww, I know), backend systems, audio/video streaming, continuous integration, and more. My Minecraft modding-related experience is so old it's essentially irrelevant.
+* Android developer since 2009, professionally since 2012, with most if not all of that work done in Kotlin since 2015. Currently Senior Software Engineer @ GOAT. Additional experience with game development, iOS (eww, I know), backend systems, audio/video streaming, continuous integration, and more. My Minecraft modding-related experience is so old it's essentially irrelevant. AKA Xenflux on Discord.
 
 ### Nahem (Hamish)
 * Hobbyist since 2013 with general experience in Java (Business Apps in Spring Framework, GameDev in LibGDX and a little bit of LWJGL) and GameDev experience primarily in the Godot Engine (C#)
