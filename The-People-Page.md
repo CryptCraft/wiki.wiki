@@ -73,3 +73,7 @@
 ### Layl
 * Currently a full-time Kotlin backend developer. Some previous experience in game development through contract work and a game dev education.
 * Favorite game: Minecraft, I know, boring choice
+
+### Berkeley_Blue
+* College freshman (CS) with ~6 years experience with Python, Java and C++. I have experience with embedded/circuit/game design, writing discord bots and meme malware, and I've recently dabbled in modding Minecraft. I made a Minecraft clone about a year ago so I have some experience about its inner workings.
+* Favorite game: shorturl.at/wxyY9
