@@ -5,8 +5,3 @@
 * Specializes in everything Forge or Minecraft related (including rendering).
 * Good with troubleshooting or helping to determine what a best-practice might be in the Forge ecosystem.
 * Feel free to ping or DM whenever you need help or just have a quick question; will try to get back to you whenever time allows.
-
-### Feffer `Feffer#9821`
-* Probably the worst programmer, but can help with troubleshooting/bug fixing if you need an extra set of eyes
-* Professional quest designer in case you want to talk about quests/quest systems
-* If you want to talk about working on a large team or imposter syndrome or general game dev, feel free to reach out
