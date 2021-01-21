@@ -23,10 +23,6 @@
 * Hobbyist since 2013 with general experience in Java (Business Apps in Spring Framework, GameDev in LibGDX and a little bit of LWJGL) and GameDev experience primarily in the Godot Engine (C#)
 * Favorite game: Wurm Unlimited
 
-### Feffer 
-* Been working at Gearbox Software for about 3 years. I was hired as a designer but did programming for Borderlands 2 VR. I've been a mission designer since then so I'm assuming everyone here is better at programming than me. My Minecraft experience is I had to teach minecraft modding for a week at a summer camp :|
-* Favorite game is Majora's Mask maybe?
-
 ### RyanV 
 * Self-taught Minecraft Modding hobbyist for around 7 years. I currently also help out with coding for another Minecraft project, which is entirely server-side. I've also dabbled with making Discord bots, other game mods, and making game prototypes in Unity and Unreal. Enthusiastic about Game Design, and looking to improve and get into coding as a profession. Worked with Java, Python, C#, JS, and HTML.
 
