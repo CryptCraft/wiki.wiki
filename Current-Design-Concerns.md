@@ -33,3 +33,9 @@
 ### Should we allow *some* kind of limited building?
 * Ability to break blocks connected to strength stat?
 * Ability to craft connected to intelligence stat?
+
+### A few DM questions
+* How does a DM's powers relate to that of content authors? Is it equivalent?
+* Do they have the same powers as server OPs?
+* How does a user become a DM?
+* How does the DM interact with combat?
