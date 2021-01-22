@@ -39,3 +39,7 @@
 * Do they have the same powers as server OPs?
 * How does a user become a DM?
 * How does the DM interact with combat?
+
+### Server stability
+* Can we handle more than 25 players? We'd have to have at least 30 for 5 DMs and 5 parties of 5.
+* What kind of server will we end up with?
