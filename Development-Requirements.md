@@ -22,6 +22,7 @@ Head to the download [here](https://www.jetbrains.com/idea/download/) and grab t
 
 No checkboxes necessary!
 
+# Github time!
 (Required) [Learn how to use Github!](https://guides.github.com/activities/hello-world/)
 
 (Optional) Grab [Sourcetree](https://www.sourcetreeapp.com/) to manage your code. It's *way* easier to visualize branches, check working copies, and managing merges with this software.
@@ -33,3 +34,7 @@ Make sure you understand the Github terminology because up next, you'll need to 
 and then create a feature branch, starting with "feature/" all lower case, and hyphens - between words. So if I wanted to add my butt as a feature, it would look like this
 
 ![MY BUTT!](https://i.imgur.com/JmeqxcK.png)
+
+then you'll want to immediately issue a pull request, or PR
+
+![PULL REQUEST](https://i.imgur.com/m65Ponv.png)
