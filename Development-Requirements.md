@@ -38,3 +38,5 @@ and then create a feature branch, starting with "feature/" all lower case, and h
 then you'll want to immediately issue a pull request, or PR
 
 ![PULL REQUEST](https://i.imgur.com/m65Ponv.png)
+
+![](https://i.imgur.com/AtsHbFi.png)
