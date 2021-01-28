@@ -15,3 +15,8 @@
 If you're pushing code that will touch anyone else's code or any other part of this project, get a code review. You should always try to get your code reviewed by someone who did not review your last commit.
 
 This has a dual purpose of preventing code deterioration through isolated pairings while also helping shuffle us around and interact with each other enough that we all get to know each other better :)
+
+# Installing IntelliJ IDEA
+Head to the download [here](https://www.jetbrains.com/idea/download/) and grab the Community edition. Ain't nobody got time to *pay* for developer tools!
+![Install image](https://i.imgur.com/5UPLjfw.png)
+No checkboxes necessary!
