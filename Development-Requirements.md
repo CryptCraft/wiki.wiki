@@ -25,3 +25,11 @@ No checkboxes necessary!
 (Required) [Learn how to use Github!](https://guides.github.com/activities/hello-world/)
 
 (Optional) Grab [Sourcetree](https://www.sourcetreeapp.com/) to manage your code. It's *way* easier to visualize branches, check working copies, and managing merges with this software.
+
+Make sure you understand the Github terminology because up next, you'll need to [fork the prototype repository](https://github.com/CryptCraft/early-prototypes)
+
+![FORK IT](https://i.imgur.com/4baLXqh.png)
+
+and then create a feature branch, starting with "feature/" all lower case, and hyphens - between words. So if I wanted to add my butt as a feature, it would look like this
+
+![MY BUTT!](https://i.imgur.com/JmeqxcK.png)
