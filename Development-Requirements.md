@@ -39,4 +39,8 @@ then you'll want to immediately issue a pull request, or PR
 
 ![PULL REQUEST](https://i.imgur.com/m65Ponv.png)
 
+Be sure to copy the URL of the next page and paste it into our #pull-requests channel.
+
+The URLs look like this: https://github.com/CryptCraft/early-prototypes/pull/##
+
 ![](https://i.imgur.com/AtsHbFi.png)
