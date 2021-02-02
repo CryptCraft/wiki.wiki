@@ -77,3 +77,8 @@
 ### Rune Robin
 * Currently working for Amazon, contractually obligated to not tell you what on though, but it's to do with drones ;)
 * Favourite game: Harry Potter and the Chamber of Secrets (GBC VERSION ***ONLY***)
+
+### Renegade Dogoo (or Doggo)
+* 6 years of java development experience, with some experience in C, and python. Currently a software engineer for a “cloud based video security solution”
+* Minor in 3D modeling and Animation, as well as Game Development. Lots of small personal projects in Unity but nothing big.
+* Favorite Game: Rune Factory 4 maybe? Or something like Satisfactory and Subnautica... really love Legend of Zelda games too... there’s too many good games to pick from
