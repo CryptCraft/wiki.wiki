@@ -4,3 +4,10 @@
 * Extract CryptMaster to its own repo
 * Extract CryptGui to its own repo
 * ForgifiedLoom and ForgeGradle concerns
+  * Support (FL devs are great to talk to and quick to fix issues, while FG has more existing tutorials and has Forge's support)
+* What mappings should we use? (MCP, Yarn, and/or Mojmap)
+  * Usability with ForgifiedLoom/ForgeGradle
+    * Both can do all three, but ForgeGradle can only support Yarn via third-party additions like [tterrag's maven](https://www.tterrag.com/yarn2mcp/) (his Yarn-only mappings _should_ be up to date if you check the maven for the nightly builds, but the MCP+Yarn ones are outdated).
+  * License concerns (Especially for Mojmap)
+  * Completeness (MCP vs Yarn; Mojmap missing param names)
+    * The developers for ForgifiedLoom are hoping to allow Mojmap to be supplemented by Yarn to add parameter names, but this is not currently available.
