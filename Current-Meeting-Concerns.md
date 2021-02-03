@@ -14,4 +14,5 @@
   * Completeness (MCP vs Yarn; Mojmap missing param names)
     * The developers for ForgifiedLoom are hoping to allow Mojmap to be supplemented by Yarn to add parameter names, but this is not currently available.
 * Distribution (curseforge slowness issues, modrinth, modpack distribution)
+* Distributing dependencies (cursemaven, maven, architectury common)
 * Progress updates, informing eachother of work done (quick showcase?)
