@@ -1,6 +1,8 @@
 # Place all concerns that need addressing at the next coder meeting.
 
 * Architectury for all?
+* GUI system talks, Compose UI & CryptGui
+* Mod licensing recommendations
 * Extract CryptMaster to its own repo
 * Extract CryptGui to its own repo
 * ForgifiedLoom and ForgeGradle concerns
@@ -11,3 +13,5 @@
   * License concerns (Especially for Mojmap)
   * Completeness (MCP vs Yarn; Mojmap missing param names)
     * The developers for ForgifiedLoom are hoping to allow Mojmap to be supplemented by Yarn to add parameter names, but this is not currently available.
+* Distribution (curseforge slowness issues, modrinth, modpack distribution)
+* Progress updates, informing eachother of work done (quick showcase?)
