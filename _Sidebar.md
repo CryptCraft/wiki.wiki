@@ -14,6 +14,8 @@
 
 [Current Design Concerns](Current-Design-Concerns)
 
+[Current Meeting Concerns](Current-Meeting-Concerns)
+
 # Important Links
 [Kanban Board](https://github.com/orgs/CryptCraft/projects/2)
 
