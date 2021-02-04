@@ -1,5 +1,13 @@
 # Place all concerns that need addressing at the next coder meeting.
 
+## Upcoming
+
+* Java/Kotlin
+* Groovy/KTS
+
+
+## 2021-02-03
+
 * Architectury for all?
 * GUI system talks, Compose UI & CryptGui
 * Mod licensing recommendations
