@@ -82,3 +82,10 @@
 * 6 years of java development experience, with some experience in C, and python. Currently a software engineer for a “cloud based video security solution”
 * Minor in 3D modeling and Animation, as well as Game Development. Lots of small personal projects in Unity but nothing big.
 * Favorite Game: Rune Factory 4 maybe? Or something like Satisfactory and Subnautica... really love Legend of Zelda games too... there’s too many good games to pick from
+
+### [TechniMan (Will)](https://github.com/TechniMan)
+* **Minecraft experience**: A [relatively simple mod](https://www.curseforge.com/minecraft/mc-addons/desert-improved-survival) that adds some desert-related stuff. Fairly proud of it, even added some icons (just edited vanilla icons shh!)
+* **Other experience**: BSc Computer Games Programming completed 6 years ago, worked on some game projects in my spare time in C++ or Unity since then. For actual work, I used to be an all-sorts developer (did bits of web, server, Android, teensy bit of iOS) but for the last year just full-stack (working with Vue.js front-end and .NET back-end). Been at the same company for 5 years
+* **Favourite game**: How can you make me choose?! Of recent times, maybe Monster Hunter World or Dragon Quest XI
+* **Currently playing**: Scott Pilgrim vs The World, World of Warcraft Classic
+* **Looking forward to playing**: Bravely Default II, Monster Hunter Rise
