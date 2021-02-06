@@ -5,7 +5,7 @@
 * Java/Kotlin
 * Groovy/KTS
 * PR reviews are stalling
-* CrpytMaster is on CurseForge now, do we want to provide a public issue tracker?
+* CryptMaster is on CurseForge now, do we want to provide a public issue tracker?
   - Who do we provide support for?
   - Should this project be moved to a public code repo? If so monorepo or single CryptMaster repo?
 
