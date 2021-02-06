@@ -8,6 +8,7 @@
 * CryptMaster is on CurseForge now, do we want to provide a public issue tracker?
   - Who do we provide support for?
   - Should this project be moved to a public code repo? If so monorepo or single CryptMaster repo?
+* ktlint setup guide/template? Which gradle plugin to use (spotless?)?
 
 
 ## 2021-02-03
