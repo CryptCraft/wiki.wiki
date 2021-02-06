@@ -84,8 +84,9 @@
 * Favorite Game: Rune Factory 4 maybe? Or something like Satisfactory and Subnautica... really love Legend of Zelda games too... there’s too many good games to pick from
 
 ### [TechniMan (Will)](https://github.com/TechniMan)
-* **Minecraft experience**: A [relatively simple mod](https://www.curseforge.com/minecraft/mc-addons/desert-improved-survival) that adds some desert-related stuff. Fairly proud of it, even added some icons (just edited vanilla icons shh!)
-* **Other experience**: BSc Computer Games Programming completed 6 years ago, worked on some game projects in my spare time in C++ or Unity since then. For actual work, I used to be an all-sorts developer (did bits of web, server, Android, teensy bit of iOS) but for the last year just full-stack (working with Vue.js front-end and .NET back-end). Been at the same company for 5 years
+* **Minecraft experience**: A [relatively simple mod](https://www.curseforge.com/minecraft/mc-addons/desert-improved-survival) that adds some desert-related stuff. Fairly proud of it, used it to teach myself Forge and even drew some icons (just edited vanilla icons shh!)
+* **Working experience**: BSc Computer Games Programming completed 6 years ago. After graduating I used to be an all-sorts developer (did bits of web, server, Android, teensy bit of iOS) but for the last year just full-stack (working with Vue.js front-end and C# .NET back-end).
+* **Gamedev**: Worked on some game projects in my spare time in C++ ([mainly this text-based dungeon-cralwer](https://github.com/TechniMan/textbased-dungeoncrawler)) or Unity ([mainly these couple of jam games](https://techniman.itch.io))
 * **Favourite game**: How can you make me choose?! Of recent times, maybe Monster Hunter World or Dragon Quest XI
 * **Currently playing**: Scott Pilgrim vs The World, World of Warcraft Classic
 * **Looking forward to playing**: Bravely Default II, Monster Hunter Rise
