@@ -4,6 +4,7 @@
 
 * Java/Kotlin
 * Groovy/KTS
+* PR reviews are stalling
 
 
 ## 2021-02-03
