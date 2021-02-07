@@ -5,3 +5,8 @@
 * Specializes in everything Forge or Minecraft related (including rendering).
 * Good with troubleshooting or helping to determine what a best-practice might be in the Forge ecosystem.
 * Feel free to ping or DM whenever you need help or just have a quick question; will try to get back to you whenever time allows.
+
+### [EddieRingle](https://github.com/EddieRingle) aka `Xenflux`
+* General programming advice
+* I do Kotlin good
+* Gradle and I are frenemies
