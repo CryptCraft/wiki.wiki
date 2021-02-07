@@ -13,19 +13,19 @@
 
 ## 2021-02-03
 
-* Architectury for all?
-* GUI system talks, Compose UI & CryptGui
-* Mod licensing recommendations
-* Extract CryptMaster to its own repo
-* Extract CryptGui to its own repo
-* ForgifiedLoom and ForgeGradle concerns
+* _(Pending YES)_ Architectury for all?
+* _(Tabled)_ GUI system talks, Compose UI & CryptGui
+* _(Pending Artists)_ Mod licensing recommendations
+* _(Tabled)_ Extract CryptMaster to its own repo
+* _(Tabled)_ Extract CryptGui to its own repo
+* _(Pending ForgifiedLoom)_ ForgifiedLoom and ForgeGradle concerns
   * Support (FL devs are great to talk to and quick to fix issues, while FG has more existing tutorials and has Forge's support)
-* What mappings should we use? (MCP, Yarn, and/or Mojmap)
+* _(Pending Yarn+Mojmap combo)_ What mappings should we use? (MCP, Yarn, and/or Mojmap)
   * Usability with ForgifiedLoom/ForgeGradle
     * Both can do all three, but ForgeGradle can only support Yarn via third-party additions like [tterrag's maven](https://www.tterrag.com/yarn2mcp/) (his Yarn-only mappings _should_ be up to date if you check the maven for the nightly builds, but the MCP+Yarn ones are outdated).
-  * License concerns (Especially for Mojmap)
+  * _(Pending Artists)_ License concerns (Especially for Mojmap)
   * Completeness (MCP vs Yarn; Mojmap missing param names)
     * The developers for ForgifiedLoom are hoping to allow Mojmap to be supplemented by Yarn to add parameter names, but this is not currently available.
-* Distribution (curseforge slowness issues, modrinth, modpack distribution)
-* Distributing dependencies (cursemaven, maven, architectury common)
-* Progress updates, informing eachother of work done (quick showcase?)
+* _(MultiMC trial with TofuToons)_ Distribution (curseforge slowness issues, modrinth, modpack distribution)
+* _(Xenoflux handling CI)_ Distributing dependencies (cursemaven, maven, architectury common)
+* _(Post in #only-code and ping me to pin it!)_ Progress updates, informing eachother of work done (quick showcase?)
