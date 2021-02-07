@@ -9,7 +9,7 @@
   - Who do we provide support for?
   - Should this project be moved to a public code repo? If so monorepo or single CryptMaster repo?
 * ktlint setup guide/template? Which gradle plugin to use (spotless?)?
-
+* Collaboration on specific aspects of the mod is clunky -- would it help to have subteams with their own group chats/channels for features like the combat system that have several people working on them at the same time?
 
 ## 2021-02-03
 
