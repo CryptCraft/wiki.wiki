@@ -10,3 +10,8 @@
 * General programming advice
 * I do Kotlin good
 * Gradle and I are frenemies
+
+### [Martmists](https://github.com/maryweeb) `Martmists#3740`
+* Lots of experience with Kotlin
+* Self-proclaimed gradle expert
+* Done quite a bit of mc dev (albeit for Fabric)
