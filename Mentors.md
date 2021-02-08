@@ -15,3 +15,7 @@
 * Lots of experience with Kotlin
 * Self-proclaimed gradle expert
 * Done quite a bit of mc dev (albeit for Fabric)
+
+### [Layl](https://github.com/LaylConway) `Layl#8888`
+* Moderate experience with Kotlin
+* Lots of experience with game development and related patterns
