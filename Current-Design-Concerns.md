@@ -1,4 +1,5 @@
 # Questions by non-designers for designers.
+## Please sign your questions and concerns!
 
 ### What exactly should the camera's functionality be?
 * Currently the design is as such:
