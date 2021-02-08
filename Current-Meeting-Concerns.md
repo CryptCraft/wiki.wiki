@@ -10,6 +10,8 @@
   - Should this project be moved to a public code repo? If so monorepo or single CryptMaster repo?
 * ktlint setup guide/template? Which gradle plugin to use (spotless?)?
 * Collaboration on specific aspects of the mod is clunky -- would it help to have subteams with their own channels/group chats for features like the combat system that have several people working on them at the same time?
+* Internal documentation (i.e. documenting things we're building, or formats for JSON resource files we create)
+  - Separate wiki in CryptCraft?
 
 ## 2021-02-03
 
