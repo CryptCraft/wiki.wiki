@@ -9,16 +9,23 @@
 * We still need a "reset camera" button so it changes central focus to the player whose turn it is.
 
 ### What happens if a combatant enters a safe zone?
+* Need to decide if this is "the player flees" or "the party flees" or "nothing"
 
 ### How do we handle object destruction during combat?
+* There is none but a discussion is still required over trees grown by combatants.
 
 ### Is there an order within each turn?
 * EG: Do you have to move, then attack/ability, or does it all cost AP and can be in any order?
 
 ### How do out-of-combat mobs operate?
 * Basically, what should their AI do?
+** We have a soft answer of "patrols a simple path" but there will be more discussion
+** Possibly want ambushing and time-based routines
 
 ### How does fleeing combat work?
+* We know we'll have an invisible "radius" of combat and leaving said radius counts as fleeing
+** We need to know if fleeing causes 1 player to leave combat or whole party
 
 ### What options does the DM have when controlling a mob?
 * Can they also flee?
+* Soft answer of "At least the same controls a player has"
