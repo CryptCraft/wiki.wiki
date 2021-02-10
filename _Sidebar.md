@@ -14,6 +14,8 @@
 
 [Current Design Concerns](Current-Design-Concerns)
 
+[Answered Design Concerns](Answered-Design-Concerns)
+
 [Current Meeting Concerns](Current-Meeting-Concerns)
 
 # Important Links
