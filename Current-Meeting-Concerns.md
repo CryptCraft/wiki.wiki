@@ -1,6 +1,11 @@
 # Place all concerns that need addressing at the next coder meeting.
 
-## Upcoming
+# Upcoming
+
+* Mixin guidelines (naming convention to avoid conflicts, on interfaces too?)
+
+
+## 2021-02-07
 
 * Java/Kotlin
 * Groovy/KTS
