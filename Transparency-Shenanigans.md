@@ -66,3 +66,6 @@ Once I update Simple Museum to support transparency, I'd like everyone to test t
 Please ping me on Discord if you have any specific questions or concerns. I'm just a hobbyist so I might not know how to answer some things, but I'd like to be helpful.
 
 <3 Denim
+
+### Addendum: Fabulous
+Fabulous (the quality setting that's higher than Fancy and Fast) can mostly resolve the issue due to how it drastically changes rendering. Trouble is, Fabulous is an optional setting, it can't catch *every* issue, and it's disabled when using shaders (Optifine may have ways of solving the problem itself, but Optifine is kind of a wildcard when it comes to rendering so I'm pretty wary). Regardless, I think it would be preferable to design things as if these workarounds didn't exist in order to minimize potential issues and maximize compatibility for the sake of users.
