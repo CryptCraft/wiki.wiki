@@ -1,6 +1,9 @@
 # Questions by non-designers for designers.
 ## Please sign your questions and concerns!
 
+### Concerns with introduction:
+* Parties are supposed to start in the capital of their race. Are parties supposed to be all 1 race? Do we want to allow people to enter the world without their entire party present? Where exactly should we be limiting class selection if parties need to have 1 of each class in the party? If we allow race mixing within a party, where do they spawn? Do we allow the concept of a party leader to decide these choices?
+
 ### What exactly should the camera's functionality be?
 * Currently the design is as such:
 ** Holding right click and dragging rotates the camera around the central focus.
