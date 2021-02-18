@@ -1,6 +1,6 @@
 # Here lies all answered design concerns
 
-## Our main design doc (onto which all of this should be added) is here: https://docs.google.com/document/d/1c0IN6LQzO1bpiRqByDjFxG2S_LSJBucbHkAtw3Y1JAQ/edit?
+## Our main design doc (onto which all of this should be added) is here: https://docs.google.com/document/d/1c0IN6LQzO1bpiRqByDjFxG2S_LSJBucbHkAtw3Y1JAQ
 
 * What is the priority of developing this mod for use by the public?
   * It’s low priority to be done (by the public) after it’s stream-ready.
