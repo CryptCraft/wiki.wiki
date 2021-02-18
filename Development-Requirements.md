@@ -6,6 +6,21 @@
 * IDE: IntelliJ
 * Style guide: [Android](https://source.android.com/setup/contribute/code-style)
 * Configuration file format: TOML
+* Mappings: Yarn (PLEASE document anything that Yarn mapping fails to cover!)
+** If you are insistent using Mojmap mappings, please message @Coders Lead in Discord to let us know
+* Language: Kotlin is heavily encouraged but optional.
+** You can still use Java if you need to.
+** The effort of learning Kotlin is less than the effort it takes to program in Java
+
+
+## The details
+* MIT will be used for code licensing
+* CC-BY 2.0 will be used for asset licensing
+* MultiMC is currently undergoing a trial run (by TofuToons and Coders) as our distribution method
+* Hosting of the distributables will occur on a public mono-repository on github
+** Discussion is continuing on how developers can extract their repos out of the mono-repo.
+* Xenflux is setting up Continuous Integration to handle distribution dependencies
+
 
 ## Currently used mods
 * [Simple Voice Chat](https://github.com/henkelmax/simple-voice-chat)
