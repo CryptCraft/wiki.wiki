@@ -6,6 +6,7 @@
 * IDE: IntelliJ
 * Style guide: [Android](https://source.android.com/setup/contribute/code-style)
 * Configuration file format: TOML
+* Gradle plugin: Forgified Loom
 * Mappings: Yarn (PLEASE document anything that Yarn mapping fails to cover!)
 ** If you are insistent using Mojmap mappings, please message @Coders Lead in Discord to let us know
 * Language: Kotlin is heavily encouraged but optional.
@@ -20,6 +21,10 @@
 * Hosting of the distributables will occur on a public mono-repository on github
 ** Discussion is continuing on how developers can extract their repos out of the mono-repo.
 * Xenflux is setting up Continuous Integration to handle distribution dependencies
+* We should use KTS buildscripts instead of groovy (build.gradle)
+** Xenflux can help you make the switch, which does not take very long.
+* We will support the Architectury API, if you wish to use it.
+** If you do this and it's possible your code will be depended on by another developer, you *must* provide support for your API to those other developers if they do not use Architectury.
 
 
 ## Currently used mods
