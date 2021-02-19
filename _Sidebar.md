@@ -26,4 +26,4 @@
 # The Team
 [The People Page](The-People-Page)
 
-[Mentors](Mentors)
+[Code-Mentors](Code-Mentors)
