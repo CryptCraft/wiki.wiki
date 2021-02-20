@@ -4,6 +4,7 @@
 
 * Mixin guidelines (naming convention to avoid conflicts, on interfaces too?)
 * Monorepo file structure (common/forge directories)
+* Mohist
 
 
 ## 2021-02-07
