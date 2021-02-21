@@ -2,7 +2,13 @@
 
 # Upcoming
 
+* Consistent Mod IDs
+  * Prefix? (e.g. `cnc_blocks`, `cnc_entities`)
+  * Java package naming? (e.g. `org_cryptcraft_blocks`)
+    * Note: `.` is not allowed in mod ids.
+  * Length is important (builders and other teams may need to type it a lot in commands and other places)
 * Mixin guidelines (naming convention to avoid conflicts, on interfaces too?)
+* For common game objects (blocks, items, entities, etc.): Separate mods or one big mod?
 * Monorepo file structure (common/forge directories)
 * Mohist
 
