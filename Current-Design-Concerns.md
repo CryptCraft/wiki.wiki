@@ -37,3 +37,11 @@
 ### What options does the DM have when controlling a mob?
 * Can they also flee?
 * Soft answer of "At least the same controls a player has"
+
+### Should NPC be immortal?
+* Should players (fyrus) be able to punch NPCs?
+** If yes, should the punches be able to kill them?
+* Should players be able to initiate combat with npc? (By punches, committing crimes in front of guards, swapping to combat mode, etc.)
+* If NPC can be killed should Players from other races be able to kill NPC in rival cities?
+** If yes, should important Quest NPC be excluded?
+* Should npc killed outside of DM tools, whether by murder or an accident like burning, suffocate, etc. be automatically revived? or should it be done on a case by case by DMs?
