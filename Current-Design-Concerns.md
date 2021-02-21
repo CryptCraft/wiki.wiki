@@ -45,3 +45,6 @@
 * If NPC can be killed should Players from other races be able to kill NPC in rival cities?
   * If yes, should important Quest NPC be excluded?
 * Should npc killed outside of DM tools, whether by murder or an accident like burning, suffocate, etc. be automatically revived? or should it be done on a case by case by DMs?
+
+### Are we building a video game or an RP system?
+* Is this "D&D in Minecraft" or "Minecraft with D&D combat"?
