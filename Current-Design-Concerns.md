@@ -11,9 +11,9 @@
 
 ### What exactly should the camera's functionality be?
 * Currently the design is as such:
-* * Holding right click and dragging rotates the camera around the central focus.
-* * Scrolling the scroll wheel up and down zooms the camera in and out of the central focus.
-* * Holding the scroll wheel button and dragging pans the camera.
+  * Holding right click and dragging rotates the camera around the central focus.
+  * Scrolling the scroll wheel up and down zooms the camera in and out of the central focus.
+  * Holding the scroll wheel button and dragging pans the camera.
 * We still need a "reset camera" button so it changes central focus to the player whose turn it is.
 
 ### What happens if a combatant enters a safe zone?
@@ -27,12 +27,12 @@
 
 ### How do out-of-combat mobs operate?
 * Basically, what should their AI do?
-* * We have a soft answer of "patrols a simple path" but there will be more discussion
-* * Possibly want ambushing and time-based routines
+  * We have a soft answer of "patrols a simple path" but there will be more discussion
+  * Possibly want ambushing and time-based routines
 
 ### How does fleeing combat work?
 * We know we'll have an invisible "radius" of combat and leaving said radius counts as fleeing
-* * We need to know if fleeing causes 1 player to leave combat or whole party
+  * We need to know if fleeing causes 1 player to leave combat or whole party
 
 ### What options does the DM have when controlling a mob?
 * Can they also flee?
@@ -40,8 +40,8 @@
 
 ### Should NPC be immortal?
 * Should players (fyrus) be able to punch NPCs?
-* * If yes, should the punches be able to kill them?
+  * If yes, should the punches be able to kill them?
 * Should players be able to initiate combat with npc? (By punches, committing crimes in front of guards, swapping to combat mode, etc.)
 * If NPC can be killed should Players from other races be able to kill NPC in rival cities?
-* * If yes, should important Quest NPC be excluded?
+  * If yes, should important Quest NPC be excluded?
 * Should npc killed outside of DM tools, whether by murder or an accident like burning, suffocate, etc. be automatically revived? or should it be done on a case by case by DMs?
