@@ -44,7 +44,13 @@
 * Should players be able to initiate combat with npc? (By punches, committing crimes in front of guards, swapping to combat mode, etc.)
 * If NPC can be killed should Players from other races be able to kill NPC in rival cities?
   * If yes, should important Quest NPC be excluded?
-* Should npc killed outside of DM tools, whether by murder or an accident like burning, suffocate, etc. be automatically revived? or should it be done on a case by case by DMs?
+* Should npc killed outside of GM tools, whether by murder or an accident like burning, suffocate, etc. be automatically revived? or should it be done on a case by case by DMs?
 
 ### Are we building a video game or an RP system?
 * Is this "D&D in Minecraft" or "Minecraft with D&D combat"?
+
+### How involved should Game Masters be in quests?
+* In the design doc "All quests need to be completable without GM involvement"
+  * Should all quests be prepared before hand by GM and given NPC with a specific clear condition?
+  * Or should the GM be able to assign and create quests on the fly in addition to pre-assigning to NPC?
+    * Should these quests only be able to be completed with a GM? or must it have a clear condition that doesn't require GM approving the quest?
