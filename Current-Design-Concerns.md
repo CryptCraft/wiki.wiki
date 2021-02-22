@@ -48,6 +48,7 @@
 
 ### Are we building a video game or an RP system?
 * Is this "D&D in Minecraft" or "Minecraft with D&D combat"?
+* Is this an RP system with significant automation?
 
 ### How involved should Game Masters be in quests?
 * In the design doc "All quests need to be completable without GM involvement"
