@@ -90,3 +90,8 @@
 * **Favourite game**: How can you make me choose?! Of recent times, maybe Monster Hunter World or Dragon Quest XI
 * **Currently playing**: Scott Pilgrim vs The World, World of Warcraft Classic
 * **Looking forward to playing**: Bravely Default II, Monster Hunter Rise
+
+
+### Karthas
+* Work experience: Went to University for CS(Machine Learning focus), but have only been coding as a hobbyist since. I intermittently contribute to open source games such as Cataclysm: Dark Days Ahead, do modding for games like Skyrim/Fallout4/Starbound/Rimworld, as well as contribute to various Minecraft mods such as Mine-and-slash, Construct Armory, Minecolonies, and Forge directly.
+* Favorite game: Maybe Skyrim or Factorio? I really don't like picking favorites.
