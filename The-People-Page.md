@@ -95,3 +95,9 @@
 ### Karthas
 * Work experience: Went to University for CS(Machine Learning focus), but have only been coding as a hobbyist since. I intermittently contribute to open source games such as Cataclysm: Dark Days Ahead, do modding for games like Skyrim/Fallout4/Starbound/Rimworld, as well as contribute to various Minecraft mods such as Mine-and-slash, Construct Armory, Minecolonies, and Forge directly.
 * Favorite game: Maybe Skyrim or Factorio? I really don't like picking favorites.
+
+
+### [Codingandtea](https://github.com/elkinsa) (or Angelique or Cat depending on the situation)
+* Person of many names working for as software engineer with Walmart in healthcare. Been working for about 2.5 years now after graduating with a B.S. in Computer Science. Minor experience through college courses in 3D modeling and game development and design.
+* **Minecraft Experience**: I actually just started playing in Jan 2021, but it really gets my hyperfocus going and I play on my own server with friends and family all the time now.
+* **Favorite Game:** If we base it on hours played Fallout 4, but I am terrible at picking favorites. I just really love western RPGs and visual novels.
