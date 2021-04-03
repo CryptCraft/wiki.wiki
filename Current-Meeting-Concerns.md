@@ -1,4 +1,4 @@
-# Place all concerns that need addressing at the next coder meeting.
+# Place all concerns that need addressing at the next coder meeting. Please sign your concern so you can represent it during the meeting. Thank you!
 
 # Upcoming
 
