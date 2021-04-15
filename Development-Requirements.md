@@ -27,6 +27,12 @@
   * If you do this and it's possible your code will be depended on by another developer, you *must* provide support for your API to those other developers if they do not use Architectury.
   * Consider installing the [Architectury plugin for IntelliJ IDEA](https://plugins.jetbrains.com/plugin/16210-architectury) if you wish to use the Architectury API.
 
+## Some Nitty Gritty
+* At the developer's discretion, you are encouraged to use "cnc_" as the prefix for your Mod ID unless you want to support your code, without prefix, outside of the project. If you do go this route, please ensure proper documentation so other CnC developers understand what your Mod ID is.
+* When naming your mixin, please use the convention of <name of class><type of mixin>
+* To avoid conflicts with other functions inside and outside of this project, it's recommended you name your functions with a project prefix such as cnc_ or something similar to cryptgui_ or cryptmaster_ where necessary. You may also use the @Unique annotation.
+* Maintain both common and forge directories in the monorepo file structure.
+
 
 ## Currently used mods
 * [Simple Voice Chat](https://github.com/henkelmax/simple-voice-chat)
