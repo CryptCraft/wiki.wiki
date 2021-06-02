@@ -2,7 +2,11 @@
 
 # Upcoming
 
-* ???
+* Making repos public - @DenimRed
+  * What might need to stay private?
+  * There's been mention of getting people interested in behind-the-scenes development of the project. If we make things public, having detailed documentation (particularly javadocs and comments) will prove _doubly_ valuable in that regard.
+  * Getting other teams to make issues would be great, though they would need GitHub accounts to do so.
+  * Most of our work isn't necessarily visible. Making full use of GitHub's milestones may help display our actual progress, instead of just relying on releases and #code-showcase posts.
 
 ## 2021-04-03
 
