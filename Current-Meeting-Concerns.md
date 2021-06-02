@@ -8,6 +8,9 @@
   * Getting other teams to make issues would be great, though they would need GitHub accounts to do so.
   * Most of our work isn't necessarily visible. Making full use of GitHub's milestones may help display our actual progress, instead of just relying on releases and #code-showcase posts.
 
+* Multi-Prototype Project structure - @RyanV97
+  * How should we properly structure our folders for multiple prototypes? Should they all be in the same gradle project, or split into multiple gradle project folders? Should we use a gradle multi-project module setup, and does that work with Architecture/ForgifiedLoom? 
+
 ## 2021-04-03
 
 * Consistent Mod IDs
