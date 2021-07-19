@@ -11,6 +11,9 @@
 * Multi-Prototype Project structure - @RyanV97
   * How should we properly structure our folders for multiple prototypes? Should they all be in the same gradle project, or split into multiple gradle project folders? Should we use a gradle multi-project module setup, and does that work with Architecture/ForgifiedLoom? 
 
+* Re-evaluate mappings decision - @DenimRed
+  * Projects like [Crane](https://github.com/architectury/crane/) will be able to fix the issue of missing parameter/lvt names for Mojang's mappings, and Forge has adopted the official mappings as their default of choice.
+
 ## 2021-04-03
 
 * Consistent Mod IDs
