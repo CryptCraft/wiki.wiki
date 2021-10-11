@@ -103,5 +103,5 @@
 * **Favorite Game:** If we base it on hours played Fallout 4, but I am terrible at picking favorites. I just really love western RPGs and visual novels.
 
 ### [Neoministein](https://github.com/Neoministein/parkguidance) (Neo for short)
-*I am currently working as a Software Engineer 4 days a week on managing legacy CI-CD pipelines and working on enterprise-level Java applications (Jakarta EE). One day a week I go to school for CS. I've got 3 years of experience in Java and created a few game jams games in unity.
+* I am currently working as a Software Engineer 4 days a week on managing legacy CI-CD pipelines and working on enterprise-level Java applications (Jakarta EE). One day a week I go to school for CS. I've got 3 years of experience in Java and created a few game jams games in unity.
 * **Favorite game**: Titanfall 2
