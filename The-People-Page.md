@@ -5,7 +5,7 @@
 * Favorite game: Blast Corps.
 
 ### Lukornia
-* Tinkered with command blocks, tinkered with making an iOS app, now here! 
+* Tinkered with command blocks, tinkered with making an iOS app, now here!
 * Favorite game: Super Paper Mario
 
 ### [DenimRed](https://github.com/DenimRed)
@@ -23,7 +23,7 @@
 * Hobbyist since 2013 with general experience in Java (Business Apps in Spring Framework, GameDev in LibGDX and a little bit of LWJGL) and GameDev experience primarily in the Godot Engine (C#)
 * Favorite game: Wurm Unlimited
 
-### RyanV 
+### RyanV
 * Self-taught Minecraft Modding hobbyist for around 7 years. I currently also help out with coding for another Minecraft project, which is entirely server-side. I've also dabbled with making Discord bots, other game mods, and making game prototypes in Unity and Unreal. Enthusiastic about Game Design, and looking to improve and get into coding as a profession. Worked with Java, Python, C#, JS, and HTML.
 
 ### Sharkk
@@ -39,7 +39,7 @@
 * My Favorite Game is Celeste, and I have written papers on how brilliant the gameplay plays into the story. My goal in Game design is to develop a game as perfectly crafted as Celeste.
 
 ### CrunchTheory
-* A programmer for the last 4 years starting in High School. Currently going through college to major in Computer Science. 
+* A programmer for the last 4 years starting in High School. Currently going through college to major in Computer Science.
 * My Favorite Game is Legend of Zelda: Ocarina of Time
 
 ### [Martmists](https://github.com/MaryWeeb)
@@ -55,9 +55,9 @@
 
 ### [Narry](https://github.com/NarryG)
 * Free time dev with a bachelors in C.S. ~8 years of experience in various languages. I like to get my hands on everything, but I mostly work in C#. Full-time work in defensive infosec.
-* Mostly develop experimental software. My main project over the past few years has been the [Real Time Corruptor](https://redscientist.com/rtc). A toolset for doing game corruptions. If you watch Vinny, this is the program he uses.  
-* I used to be super active in the Source Filmmaker community, as well as somewhat active in the Gmod & TF2 modding communities, so I know my way around gamedev, although I never actually did it in full-force until 2020.  
-* I taught myself Unity and acted as the lead technical director on [Vine Realms](https://varietyishope.itch.io/vinerealms) over the course of 4 months from March - July 2020. Vine Realms is an online multiplayer walking simulator created for the yearly [Vinesauce is Hope](https://hope.vineshroom.net/) charity event. I did everything from programming the entire game to managing the network infrastructure, and pretty much everything technical in-between. 
+* Mostly develop experimental software. My main project over the past few years has been the [Real Time Corruptor](https://redscientist.com/rtc). A toolset for doing game corruptions. If you watch Vinny, this is the program he uses.
+* I used to be super active in the Source Filmmaker community, as well as somewhat active in the Gmod & TF2 modding communities, so I know my way around gamedev, although I never actually did it in full-force until 2020.
+* I taught myself Unity and acted as the lead technical director on [Vine Realms](https://varietyishope.itch.io/vinerealms) over the course of 4 months from March - July 2020. Vine Realms is an online multiplayer walking simulator created for the yearly [Vinesauce is Hope](https://hope.vineshroom.net/) charity event. I did everything from programming the entire game to managing the network infrastructure, and pretty much everything technical in-between.
 * I have never modded Minecraft in my life. I'm here to act as the thorn in everyone's side, do infrastructure stuff if needed, and be a person to bounce things off of. I'm very good at finding edge-cases.
 * Favorite game: Uhhhhh
 
@@ -101,3 +101,7 @@
 * Person of many names working for as software engineer with Walmart in healthcare. Been working for about 2.5 years now after graduating with a B.S. in Computer Science. Minor experience through college courses in 3D modeling and game development and design.
 * **Minecraft Experience**: I actually just started playing in Jan 2021, but it really gets my hyperfocus going and I play on my own server with friends and family all the time now.
 * **Favorite Game:** If we base it on hours played Fallout 4, but I am terrible at picking favorites. I just really love western RPGs and visual novels.
+
+### [Neoministein](https://github.com/Neoministein/parkguidance) (Neo for short)
+*I am currently working as a Software Engineer 4 days a week on managing legacy CI-CD pipelines and working on enterprise-level Java applications (Jakarta EE). One day a week I go to school for CS. I've got 3 years of experience in Java and created a few game jams games in unity.
+* **Favorite game**: Titanfall 2
