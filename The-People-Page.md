@@ -105,3 +105,8 @@
 ### [Neoministein](https://github.com/Neoministein/parkguidance) (Neo for short)
 * I am currently working as a Software Engineer 4 days a week on managing legacy CI-CD pipelines and working on enterprise-level Java applications (Jakarta EE). One day a week I go to school for CS. I've got 3 years of experience in Java and created a few game jams games in unity.
 * **Favorite game**: Titanfall 2
+
+### [Monatry](https://github.com/Monatry)
+* **Work experience**: 4-ish years as back-end developer in e-commerce, using mainly Nodejs and Python. But have been messing with Unity C# for roughly 6 years with art help from my wife. Lots of cool demos with no finished products to speak of though. I exclusively work on projects I can't realistically finish. Can't get motivated unless it's something I believe would be absolutely amazing. Even if it's never finished!
+* **Minecraft experience**: Starting that right now!
+* **Favorite game**: Could never stick to one. I beat Webbed today and that was sick.
