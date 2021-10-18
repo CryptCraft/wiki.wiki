@@ -110,3 +110,8 @@
 * **Work experience**: 4-ish years as back-end developer in e-commerce, using mainly Nodejs and Python. But have been messing with Unity C# for roughly 6 years with art help from my wife. Lots of cool demos with no finished products to speak of though. I exclusively work on projects I can't realistically finish. Can't get motivated unless it's something I believe would be absolutely amazing. Even if it's never finished!
 * **Minecraft experience**: Starting that right now!
 * **Favorite game**: Could never stick to one. I beat Webbed today and that was sick.
+
+###[KingSonicChaos](https://github.com/EJ-G0mez) (Just call me Sonic)
+* Fourth year Computer Systems Engineer. Although I have no solid work-experience I have worked in small indie-game development in both Android Studio and Unity.
+* I am experienced in Java, Python, a little bit of C, and Kotlin.
+* **Favorite Game**: the entirety of the Borderlands franchise
