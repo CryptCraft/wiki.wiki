@@ -111,7 +111,7 @@
 * **Minecraft experience**: Starting that right now!
 * **Favorite game**: Could never stick to one. I beat Webbed today and that was sick.
 
-###[KingSonicChaos](https://github.com/EJ-G0mez) (Just call me Sonic)
+### [KingSonicChaos](https://github.com/EJ-G0mez) (Just call me Sonic)
 * Fourth year Computer Systems Engineer. Although I have no solid work-experience I have worked in small indie-game development in both Android Studio and Unity.
 * I am experienced in Java, Python, a little bit of C, and Kotlin.
 * **Favorite Game**: the entirety of the Borderlands franchise
