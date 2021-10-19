@@ -23,3 +23,8 @@
 ### [Ciaran](https://github.com/ciarandeg) `ciaran#0248`
 * Average at most things that are specific to this project, but has sunk a lot of time in at this point
 * Good at digital audio if you want help with that lol
+
+### [Ryan](https://github.com/RyanV97/) `RyanV#3401`
+* Experienced with Forge and Minecraft Modding in general.
+* Made the current Dialog prototype. (As rough as the prototype currently is)
+* Happy to help with issues or just general game/system design talk. Open to pings or DMs.
