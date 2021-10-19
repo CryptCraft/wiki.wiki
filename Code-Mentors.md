@@ -19,3 +19,7 @@
 ### [Layl](https://github.com/LaylConway) `Layl#8888`
 * Moderate experience with Kotlin
 * Lots of experience with game development and related patterns
+
+### [Ciaran](https://github.com/ciarandeg) `ciaran#0248`
+* Average at most things that are specific to this project, but has sunk a lot of time in at this point
+* Good at digital audio if you want help with that lol
