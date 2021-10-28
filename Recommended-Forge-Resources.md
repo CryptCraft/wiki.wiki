@@ -1,6 +1,7 @@
 # Recommended Modding Resources (Forge)
 ## Official Forge Resources
 - [The official Forge documentation](https://mcforge.readthedocs.io/en/1.16.x/)
+- [Forge community wiki](https://forge.gemwire.uk/wiki/Main_Page) (oftentimes more useful than the official documentation)
 - [Forge repo](https://github.com/MinecraftForge/MinecraftForge)
 - [Forge forum](https://forums.minecraftforge.net/)
 - [Forge forum's common issues thread](https://forums.minecraftforge.net/topic/61757-common-issues-and-recommendations/)
