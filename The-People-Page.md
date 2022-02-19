@@ -26,9 +26,9 @@
 ### RyanV
 * Self-taught Minecraft Modding hobbyist for around 7 years. I currently also help out with coding for another Minecraft project, which is entirely server-side. I've also dabbled with making Discord bots, other game mods, and making game prototypes in Unity and Unreal. Enthusiastic about Game Design, and looking to improve and get into coding as a profession. Worked with Java, Python, C#, JS, and HTML.
 
-### Sharkk
-* Full time CS/Game Design student who constantly starts and restarts Unity projects with every new idea. Makes annoying Discord bots occasionally. Ask me about my high school FRC drama!
-* Favorite game changes a lot. Right now, SSBM and Kirby Air Ride.
+### [Sharkk](https://github.com/sharkked)
+* Full time CS student but still mostly self taught in too many languages, 10 year hobbyist, zero professional experience. Making a game in Godot, but I bounce between projects like a pinball. I do annoying Discord bots occasionally. 
+* Favorite game: Super Smash Bros Melee
 
 ### Celes
 * 10 Years of development experience ranging from student to professional. Currently a software engineer by profession.  I have a degree in computer science.
