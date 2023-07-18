@@ -1,14 +1,16 @@
 <p align="center"><img src="https://i.imgur.com/y8vKhbv.png"></p>
 
 # Crypts & Creepers - Introduction to Prototyping
-Welcome to this little (but hopefully helpful!) guide to help you with getting into Minecraft Modding, and prototyping for C&C.  
+Welcome to this little (but hopefully helpful!) guide to help you with getting started with Minecraft Modding and prototyping for C&C.  
 
-The aim of this guide is to provide information on getting setup for making a mod, and to give you some basic information and tips based on our experiences.
+The aim of this guide is to provide information on getting a development environment setup for making a mod, and to give you some basic information and tips based on our experiences.
 
-While I will try to explain some common/core concepts to try and help you understand how to make mods effectively, this won't be a complete tutorial guide on modding. We aim to make more some in depth resources for specific or more advanced topics, but the goal of this particular guide is to help you get setup and ready for the basics.
+While I will try to explain some common/core concepts to try and help you understand how to make mods effectively, this won't be a complete tutorial guide on modding. We aim to make more some in depth resources for specific or more advanced topics, but the goal of this particular guide is to help you get setup and ready for the basics. I will, however, be linking you to more step-by-step tutorials and guides.
 
-> _**While I may link to relevant pages for various terms used in this guide, you aren't expected to download anything from all of these pages unless specified.**_  
+> _**While I may link to relevant pages for various terms used in this guide, you aren't expected to download anything or read everything from all of these pages unless specified. This is simply to help point you to some places with more details on particular topics.**_  
 > _So don't worry if you find yourself on a random Github repo and unsure if you need to download anything or not!_
+
+<br>
 
 ---
 
@@ -23,30 +25,39 @@ We **highly** recommend [IntelliJ IDEA](https://www.jetbrains.com/idea/) (The Co
 To actually get modding, you'll need to get yourself a Project setup with [Gradle](https://gradle.org/).  
 Gradle is simply a tool that handles a lot of tasks and building for us.  
 
-For C&C, we're currently targeting the [Fabric mod loader](https://fabricmc.net/) and so that is what this guide will be focused on.  
-There are two ways we recommend using to get setup for prototyping; [The Minecraft Development Plugin](#minecraft-development-plugin) or [Our Prototyping Template](#template)
+For C&C, we're currently targeting the [Fabric mod loader](https://fabricmc.net/), and so that is what this guide will be focused on.  
+There are two methods we recommend using to get setup for prototyping; [Our Prototyping Template](#template) or [The Minecraft Development Plugin](#minecraft-development-plugin)
 
 ### Template
 We've put together a simple Template to allow for quick and easy setup. The template has some adjustments made to it, and may be adapted further in the future as the project evolves and we determine things like Common Shared Libraries etc.
 
-You can [**download or clone the template**](https://github.com/CryptCraft/Prototyping-Template), and setup is as simple as renaming the folder as you like, and opening it in IntelliJ.  
-IntelliJ will handle the rest for you, which may take some time. Once imported, follow the README for additional setup, and some basic info on the template.
+You can [**download or fork and clone the template**](https://github.com/CryptCraft/Prototyping-Template)  
+Once you have the template on your computer, simply rename the folder as you like, and open it in IntelliJ to begin setup.  
+
+![](https://i.imgur.com/XNV43SW.png)
+
+IntelliJ will handle the majority of the work for you, which may take some time. Once imported, follow the README for additional setup, and some basic info on the template.
 
 ### Minecraft Development Plugin
+>**Whether you wish to use this method or our template, I would highly recommend installing this plugin either way as it has some quality of life features that can be handy for Minecraft modding.**
+
 IntelliJ allows us to use Plugins to add additional features for making our coding lives easier.  
-One such plugin is the [Minecraft Development Plugin.](https://mcdev.io/) Whether you wish to use this method or our template, I would highly recommend installing this plugin either way as it has some quality of life features that can be handy for Minecraft modding.
+One such plugin is the [Minecraft Development Plugin.](https://mcdev.io/)
 
 With this plugin installed, when you go to create a New Project in IntelliJ, you'll have a Minecraft tab, which has a number of options for setting up a basic starting template for some of the various mod and plugin loaders.
 
 ![](https://i.imgur.com/nQrMFiS.png)  
-> **Be warned;** The plugin can be somewhat finnicky when it generates your mod files, especially based on how you name your project.
+> **Be warned;** The plugin can be somewhat sensitive when it generates your mod files, especially based on how you name your project.
 >
-> From my testing, **do not use spaces, numbers, or uppercase letters** in your Project Name. For some reason these cause your base mod files to not generate with the basic starting code they need.
+> From my testing, **do not use spaces, numbers, underscores, or uppercase letters** in your Project Name. For some reason these cause your base mod files to not generate properly, missing the basic starting code they need.
+> 
+> A working mod class should implement ModInitializer as shown below, so if your starting code doesn't then you can just do this manually
+> ![](https://i.imgur.com/yksPW5x.png)
 
-As shown above, we want `Fabric` as our Platform, and `1.19.2` for our Minecraft Version.  
+We want to make sure we select `Fabric` as our Platform, and `1.19.2` for our Minecraft Version.  
 The various other Version properties should automatically choose the latest versions, so these should be fine to leave as is unless you have specific requirements.  
 
-**We do recommend selecting `Use Official Mappings`** as this means your mappings will be set to "Mojmap".  
+**We do recommend selecting `Use Official Mappings`** to set your mappings to "Mojmap", which is our recommended mappings.  
 Mappings determine what different classes, functions, and parameters are named within the Minecraft source code, and so the main reason we suggest using a specific set of mappings is so that we can more easily understand your code and helps Code Mentors provide assistance with less confusion from these things being differently named.
 
 **JDK** needs to be `Java 17` for 1.19.2. Luckily IntelliJ can install and manage your JDK versions.
@@ -76,7 +87,7 @@ Your Main Mod Class (and Client Mod Class) will be the initial point of contact 
 
 It's important that you make sure the entrypoints in your **fabric.mod.json** file match the package location and name of your Mod Classes so that Fabric can initialize your mod.
 
-### **Mod IDs and Identifiers/Resource Locations**  
+### [**Mod IDs and Identifiers/Resource Locations**](https://fabricmc.net/wiki/tutorial:terms#mod_id)  
 Mod IDs are simply a unique string that is used to define and refer to your mod. They must be lowercase, and cannot contain spaces or special characters outside of `-` and `_`.  
 
 Your Mod ID is used in quite a few places, most commonly when registering objects and referencing assets under your mod's namespace.   
@@ -85,9 +96,9 @@ This means you will usually find yourself using your Mod ID in `ResourceLocation
 
 For example. Creating an ```ResourceLocation``` as follows;
 ```java
-new ResourceLocation("my-mod", "textures/some_texture.png");
+new ResourceLocation("my_mod", "textures/some_texture.png");
 ```
-will create an identifier that refers to an asset located at `assets/my-mod/textures/some_texture.png`.
+will create an identifier that refers to an asset located at `assets/my_mod/textures/some_texture.png`.
 
 ### [**Registration**](https://fabricmc.net/wiki/tutorial:registry)  
 Registries are where we tell Minecraft about our brand new shiny Item, Block, or most other types of content, that we want to add to the game.
